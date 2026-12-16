@@ -9,4 +9,4 @@
 Latihan implementasi komunikasi IoT berbasis cloud menggunakan **ESP32** dan **Blynk Cloud** untuk mengendalikan aktuator LED (`V0`) serta memantau sensor suhu (`V1`) dan kelembapan (`V2`).
 
 ## Dokumentasi Hasil
-![Dashboard Blynk](screenshot-blynk.png)
+![Dashboard Blynk](screenshot-blynk.png.jpg)
