@@ -10,3 +10,5 @@ Latihan implementasi komunikasi IoT berbasis cloud menggunakan **ESP32** dan **B
 
 ## Dokumentasi Hasil
 ![Dashboard Blynk](screenshot-blynk.png.jpg)
+## Link Simulasi Wokwi
+(https://wokwi.com/projects/483549010595284993)
